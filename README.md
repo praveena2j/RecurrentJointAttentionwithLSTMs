@@ -4,6 +4,8 @@ Code for our paper "Recursive Joint Attention for Audio-Visual Fusion in Regress
 > **Related work · CVPR Workshops 2025**
 > How much should each attention step contribute? Our [gated fusion models](https://praveena2j.github.io/grjca/) learn a separate mixture of the original and intermediate features for each stream. [Try both PyTorch blocks on CPU](https://github.com/praveena2j/ABAW8#try-both-blocks-on-cpu).
 
+For temporal models trained from sparse frame annotations, see the [action unit walkthrough](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/blob/main/guide/action-units.md) in our IEEE TAFFC survey guide.
+
 ## Citation
 
 If you find this code useful for your research, please cite our paper.
