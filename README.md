@@ -1,6 +1,9 @@
 # Recursive Joint Attention of Audio-Visual Fusion for Dimensional Emotion Recognition
 Code for our paper "Recursive Joint Attention for Audio-Visual Fusion in Regression Based Emotion Recognition" accepted to ICASSP 2023. Our paper can be found here https://ieeexplore.ieee.org/abstract/document/10095234.
 
+> **Related work · CVPR Workshops 2025**
+> How much should each attention step contribute? Our [gated fusion models](https://praveena2j.github.io/grjca/) learn a separate mixture of the original and intermediate features for each stream. [Try both PyTorch blocks on CPU](https://github.com/praveena2j/ABAW8#try-both-blocks-on-cpu).
+
 ## Citation
 
 If you find this code useful for your research, please cite our paper.
